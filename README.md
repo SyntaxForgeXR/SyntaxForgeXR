@@ -1,123 +1,190 @@
-# Hi there, I'm Dhruv Shah 👋
+<div align="center">
 
-<h3 align="center">Full Stack Developer | Python Enthusiast | AI Explorer | Robotics Mentor</h3>
+# 👋 Hey, I'm Dhruv Shah
 
-<p align="center">
-  Building scalable web applications, exploring AI, and teaching the next generation of programmers.
-</p>
+### 🚀 Full Stack Developer • Python Enthusiast • AI Explorer • Robotics Mentor
 
----
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=24&pause=1000&color=00C2FF&center=true&vCenter=true&width=700&lines=Building+Full-Stack+Applications;FastAPI+%7C+React+%7C+MongoDB;Exploring+Artificial+Intelligence;Always+Learning+Something+New!" />
 
-## 🚀 About Me
-
-- 💻 Full Stack Developer specializing in **React.js, FastAPI, MongoDB & REST APIs**
-- 🤖 Passionate about **Artificial Intelligence, Automation & Robotics**
-- 📈 Currently building **Mitesh Shah Trading Academy** using React + FastAPI
-- 🌱 Learning advanced backend architecture, cloud deployment, and AI integrations
-- 👨‍🏫 Mentor for Programming, Python, Electronics & Robotics
-- 🎯 Goal: Build impactful software that solves real-world problems
+</div>
 
 ---
 
-## 🛠 Tech Stack
+# 💫 About Me
 
-### Languages
+```python
+class DhruvShah:
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+    def __init__(self):
+        self.role = "Full Stack Developer"
+        self.location = "India 🇮🇳"
 
----
+        self.code = [
+            "Python",
+            "JavaScript",
+            "Java",
+            "C",
+            "C++"
+        ]
 
-### Frontend
+        self.backend = [
+            "FastAPI",
+            "Node.js",
+            "Express"
+        ]
 
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/TailwindCSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+        self.frontend = [
+            "React",
+            "Tailwind CSS",
+            "Vite"
+        ]
 
----
+        self.database = [
+            "MongoDB"
+        ]
 
-### Backend
+        self.interests = [
+            "Artificial Intelligence",
+            "Automation",
+            "Robotics",
+            "Teaching"
+        ]
 
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![NodeJS](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
-
----
-
-### Database
-
-![MongoDB](https://img.shields.io/badge/MongoDB-13AA52?style=for-the-badge&logo=mongodb&logoColor=white)
-
----
-
-### Tools
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-
----
-
-## 🚧 Current Projects
-
-### 📊 Mitesh Shah Trading Academy
-A modern trading academy platform built using:
-
-- React.js
-- FastAPI
-- MongoDB
-- Tailwind CSS
-- JWT Authentication
-- Webinar Management
-- Admin Dashboard
+    def current_focus(self):
+        return [
+            "Building Trading Platforms",
+            "Learning Cloud Deployment",
+            "Creating AI-powered Applications"
+        ]
+```
 
 ---
 
-## 📈 GitHub Stats
+# ⚡ Tech Arsenal
 
 <p align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight"/>
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight"/>
+<img src="https://skillicons.dev/icons?i=python,fastapi,react,tailwind,vite,nodejs,express,mongodb,git,github,vscode,java,cpp,c,js,mysql"/>
 
 </p>
 
 ---
 
-## 🔥 GitHub Streak
+# 🚀 Featured Project
+
+## 📈 Mitesh Shah Trading Academy
+
+A modern trading education platform built with:
+
+✨ React.js
+
+✨ FastAPI
+
+✨ MongoDB
+
+✨ JWT Authentication
+
+✨ Admin Dashboard
+
+✨ Webinar Management
+
+✨ Responsive UI
+
+---
+
+# 📊 GitHub Analytics
 
 <p align="center">
 
-<img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true"/>
+
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true"/>
 
 </p>
 
 ---
 
-## 📫 Connect With Me
-
-- 💼 LinkedIn: https://linkedin.com/in/YOUR_LINK
-- 🌐 Portfolio: Coming Soon
-- 📧 Email: YOUR_EMAIL
-
----
-
-## 💡 Quote
-
-> *"Code. Learn. Build. Repeat."*
-
----
+# 🔥 Contribution Streak
 
 <p align="center">
 
-⭐ Thanks for visiting my profile!
+<img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true"/>
 
 </p>
+
+---
+
+# 📈 Contribution Graph
+
+<p align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&theme=tokyo-night&hide_border=true"/>
+
+</p>
+
+---
+
+# 🏆 GitHub Trophies
+
+<p align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=YOUR_USERNAME&theme=tokyonight&no-frame=true&margin-w=15"/>
+
+</p>
+
+---
+
+# 🌟 What I'm Working On
+
+🌱 Building Full Stack Applications
+
+🤖 Exploring AI Integrations
+
+📊 Trading Platform Development
+
+☁️ Learning Cloud & DevOps
+
+---
+
+# 🎯 Fun Facts
+
+💻 I love solving real-world problems with code.
+
+🎓 I enjoy teaching programming and robotics.
+
+⚙️ Clean code > Clever code.
+
+🚀 Every project teaches something new.
+
+☕ Coffee + Music + Coding = Perfect Day
+
+---
+
+# 🤝 Let's Connect
+
+<p align="center">
+
+<a href="https://linkedin.com/in/YOUR_LINK">
+<img src="https://skillicons.dev/icons?i=linkedin"/>
+</a>
+
+<a href="https://github.com/YOUR_USERNAME">
+<img src="https://skillicons.dev/icons?i=github"/>
+</a>
+
+</p>
+
+---
+
+<div align="center">
+
+## 💡 Favorite Quote
+
+*"First, solve the problem. Then, write the code."*  
+— John Johnson
+
+---
+
+⭐ If you like my work, consider giving a ⭐ to my repositories!
+
+</div>
